@@ -1,0 +1,47 @@
+# === Data & artifacts ===
+data/
+outputs*/
+outputs/
+models/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.tflite
+*.npz
+*.npy
+*.pickle
+*.pkl
+
+# Audio/raw media
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# Notebooks caches
+.ipynb_checkpoints/
+
+# Python build/cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+dist/
+
+# Env & IDE
+venv/
+.env
+.env.*
+*.code-workspace
+.vscode/
+.idea/
+
+# OS
+.DS_Store
